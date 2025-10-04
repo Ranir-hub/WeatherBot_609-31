@@ -13,7 +13,7 @@ string cityPrev = "";
 
 using var cts = new CancellationTokenSource();
 
-var bot = new TelegramBotClient("8113331167:AAEOsIFMLz7kjBU3NA4kVYx_YHAxZxr5vmg", cancellationToken: cts.Token);
+var bot = new TelegramBotClient("key", cancellationToken: cts.Token);
 var me = await bot.GetMe();
 bot.OnMessage += OnMessage;
 

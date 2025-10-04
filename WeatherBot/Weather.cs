@@ -14,7 +14,7 @@ namespace WeatherBot
 {
     public class Weather
     {
-        private string apiKey = "zpka_757026bcfea04c36aaca4008badf75b1_c6550a22";
+        private string apiKey = "key";
         public async Task<string?> GetLocationKey(string location)
         {
             var client = new HttpClient();
